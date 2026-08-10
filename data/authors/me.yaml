@@ -2,115 +2,210 @@ schema: hugoblox/author/v1
 slug: me
 is_owner: true
 name:
-  display: Dr. Alex Johnson
-  given: Alex
-  family: Johnson
+  display: A H M Mainul Islam
+  given: A H M Mainul
+  family: Islam
   alternate: ''  # Example: 王伟
   pronunciation: ''  # Example: Wáng Wěi
   pronouns: he/him
 postnominals:
   - PhD
-  - MIEEE
+  - MA
 status:
-  icon: "☕️"
-role: Senior AI Research Scientist
+  icon: "🗺️"
+role: Geospatial Data Expert
 bio: |
-  Alex Johnson is a Senior AI Research Scientist at Meta AI. His research
-  has been published in top conferences like NeurIPS and ICML, with over
-  10,000 citations. Alex is passionate about pushing the boundaries of AI
-  while ensuring ethical development.
+  Mainul islam is a Geospatial Data Expert graduated from the University of Iowa. His research focuses on using GIS and Remote Sensing tools to explore environmental component monitoring and management strategies.
 
-affiliations:
-  - name: Meta AI
-    url: https://ai.meta.com/
+# affiliations:
+#   - name: Geospatial Portfolio
+#     url: https://geog3540.github.io/ahmmislam/
 
 links:
   - icon: at-symbol
-    url: mailto:alex.johnson@example.com
+    url: mailto:ahmmainulislam@gmail.com
     label: E-mail Me
   - icon: brands/x
-    url: https://x.com/example
+    url: https://x.com/MainulI13712924
   - icon: brands/github
-    url: https://github.com/example
+    url: https://github.com/Mainul013
   - icon: brands/linkedin
-    url: https://www.linkedin.com/in/example/
+    url: https://www.linkedin.com/in/ahm-mainul-islam/
   - icon: academicons/google-scholar
-    url: https://scholar.google.com/citations?user=example
+    url: https://scholar.google.com/citations?user=HoeaNdYAAAAJ&hl=en&oi=ao
   - icon: academicons/orcid
-    url: https://orcid.org/0000-0002-1825-0097
+    url: https://orcid.org/0000-0003-3338-1068
 
 interests:
-  - Large Language Models
-  - Computer Vision
-  - Reinforcement Learning
-  - AI Ethics
+  - Hyperspectral Remote Sensing
+  - GIS
+  - Machine Learning
+  - Python
+  - R
+  - Envioronmental Monitoring and Sustainable Management
+  - Plant Phenotyping
 
 education:
-  - degree: PhD Computer Science
-    institution: Stanford University
-    start: 2015-09-01
-    end: 2019-06-30
+  - degree: MA in GIS and Cartography
+    institution: University of Iowa
+    # start: 2021-08-16
+    # end: 2026-07-20
     summary: |
-      Thesis on scaling laws for neural language models. Published 5 papers in NeurIPS and ICML.
+      Estimating Photosynthetic Capacity in Blighted Bur Oaks Using Leaf Hyperspectral Reflectance and Machine Learning Models: Model Generalizability 
     button:
       text: Download dissertation
       url: /resume.pdf
       icon: hero/arrow-down-tray
-  - degree: MS Computer Science
-    institution: Carnegie Mellon University
-    start: 2013-09-01
-    end: 2015-05-31
-  - degree: BS Computer Science
-    institution: MIT
-    start: 2009-09-01
-    end: 2013-05-31
+  - degree: MA in Geography
+    institution: Kent State University
+    # start: 2019-08-24
+    # end: 2021-12-20
+    summary: |
+      Tracking Cyclonic Impact and Recovery Rate of Mangrove Forest using Remote Sensing: A Case Study of the Sundarbans, Bangladesh
+    button:
+      text: Download Thesis
+      url: https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=kent1636397351317072&disposition=inline
+      icon: hero/arrow-down-tray
+  - degree: Bachelor in Urban and Regional Planning
+    institution: Khulna University of Eningeering & Technology (KUET)
+    # start: 2012-02-11
+    # end: 2016-06-10
+    summary: |
+      Slum Severity Index for Bangladesh: A Case Study of Khulna, Bangladesh
 
 experience:
-  - role: Senior AI Research Scientist
-    org: Meta AI
-    start: 2020-01-01
+  - role: Graduate Student Statistical Consultant (GIS and R)
+    org: Center for Social Science Innovation (CSSI), University of Iowa
+    start: 2025-08-01
+    end: 2026-05-15
     summary: |
-      Leading research on multimodal AI systems. Contributed to Llama 2 and other open-source models.
-    button:
-      text: View portfolio
-      url: /
-      icon: hero/arrow-down-tray
-  - role: AI Research Intern
-    org: OpenAI
-    start: 2019-06-01
-    end: 2019-12-31
+      - •	Provided geospatial data management and technical consulting in ArcGIS Pro and R.
+      - •	Assisted staff and students across departments to integrate, query and analyze structured spatial and tabular datasets.
+      - •	Designed and led training workshops on geospatial data integration, quality assurance and cartographic visualizations such as choropleth and bivariate mapping using census data.
+
+  - role: Graduate Teaching Assistant (GIS)
+    org: School of Earth, Environment, and Sustainability (SEES), University of Iowa
+    start: 2021-06-01
+    end: 2026-05-01
     summary: |
-      Worked on GPT-3 scaling. Co-authored paper on prompt engineering.
+      - •	Managed and maintained geospatial datasets and file geodatabases supporting spatial analysis coursework and research projects for 540 multidisciplinary students.
+      - •	Delivered structured technical instruction on geospatial data models (raster/vector), coordinate systems and spatial modeling, built data literacy across an interdisciplinary student body.
+      - •	Conducted QA/QC troubleshooting on GIS platforms and project management interfaces.
 
-skills:
-  - name: Technical Skills
-    items:
-      - label: Python
-        level: 5
-      - label: Machine Learning
-        level: 5
-      - label: Cloud Computing
-        level: 4
-  - name: Research & Communication
-    items:
-      - label: Academic Writing
-        level: 5
-      - label: Conference Presentations
-        level: 4
-      - label: Grant Proposals
-        level: 4
+  - role: Geospatia Analyst and Mentor
+    org: NASA DEVELOP
+    start: 2024-06-03
+    end: 2024-08-09
+    summary: |
+      - •	Led a project team in an environmental monitoring project while overseeing the full pipeline from data integration and ingestion through modeling and final analysis. 
+      - •	Built a habitat suitability model integrating satellite imagery, terrain and climate datasets, translating multi-source geospatial inputs. 
+      - •	Designed GIS-based accessibility maps supporting field monitoring and land-management decisions for partner agencies. Automated Sentinel-2 data processing and spectral classification workflows.
 
-languages:
-  - name: English
-    level: 5
-    label: Native
-  - name: Spanish
-    level: 4
-    label: Fluent
+  - role: Research Assistant
+    org: University of Iowa
+    start: 2022-06-01
+    end: 2022-08-10
+    summary: |
+      - •	Developed partial least squares regression (PLSR) model to analyze hyperdimensional leaf spectral data.
+      - •	Collected leaf photosynthetic measurements using leaf spectrometer and portable photosynthesis systems.
 
-awards:
-  - title: Best Paper Award
-    awarder: NeurIPS
-    date: "2022-12-01"
-    summary: Awarded for groundbreaking work on efficient training of large models.
-    icon: hero/trophy
+  - role: Research Assistant
+    org: Biogeography & Landscape Dynamics Lab, Department of Geography, Kent State University
+    start: 2020-06-01
+    end: 2020-08-15
+    summary: |
+      - • Mapped the severity of post-cyclone forest damage using a GIS-derived NDVI anomaly approach.
+      - • Developed Google Earth Engine (GEE) workflows to automate the retrieval and processing of Landsat and MODIS imagery to generate mean NDVI inputs for anomaly analysis.
+
+  - role: Graduate Teaching Assistant
+    org: Department of Geography, Kent State University
+    start: 2019-08-01
+    end: 2021-05-20
+    summary: |
+      - • Taught Physical Geography Laboratory to the undergraduate students.
+      - • Contents included basic geography, seasonal patterns, weather & climate, soil, stream, glacier etc.
+
+  - role: Associate & Analyst (GIS and Market Research)
+    org: Inspira Advisory & Consulting Ltd., Dhaka, Bangladesh
+    start: 2018-01-12
+    end: 2019-06-15
+    summary: |
+      - •	Led development of a Web GIS platform visualizing humanitarian aid distribution among NGOs during the Rohingya crisis. 
+      - •	Conducted location and market feasibility analyses integrating spatial and economic datasets.
+
+  - role: GIS intern
+    org: USAID Bangladesh
+    start: 2017-11-01
+    end: 2018-05-01
+    summary: |
+      - •	Performed spatial database management and QA/QC across multi-project USAID programs.
+      - •	Standardized data inputs to ensure consistency, traceability and audit-readiness of field program datasets.
+
+  - role: GIS Analyst
+    org: Desh Upodesh Ltd.
+    start: 2016-08-01
+    end: 2017-08-01
+    summary: |
+      - •	Managed and analyzed structured spatiotemporal geographic datasets.
+      - •	Conducted spatial suitability and vulnerability analysis for infrastructure and land-use planning.
+
+  - role: Planning Intern
+    org: RAJUK (the Capital Development Authority in Dhaka, Bangladesh)
+    start: 2015-05-01
+    end: 2015-06-01
+    summary: |
+      - • Attached to the Regional Development Planning (RDP) Consultancy Services under the City Regional Development Project (CRDP).
+      - • Contributed as a team member to the Revised Detailed Area Plan (DAP).
+      - • Gained hands-on experience in preparing the Structure Plan (SP) and DAP for Dhaka City.
+      - • Trained in SP and DAP preparation, planning laws and rules, housing, land use planning, transportation, survey-based GIS and remote sensing database analysis.
+
+# skills:
+#   - name: Technical Skills
+#     items:
+#       - label: GIS
+#         level: 5
+#       - label: Remote Sensing
+#         level: 5
+#       - label: Machine Learning
+#         level: 5
+#       - label: R
+#         level: 5
+#       - label: Python
+#         level: 3
+#   - name: Research & Communication
+#     items:
+#       - label: Academic Writing
+#         level: 5
+#       - label: Conference Presentations
+#         level: 5
+#       - label: Grant Proposals
+#         level: 2.5
+#   - name: Productivity Tools
+#     items:
+#       - label: MS Word
+#         level: 5
+#       - label: MS Excel
+#         level: 5
+#       - label: MS PowerPoint
+#         level: 5
+#   - name: Equipment
+#     items:
+#       - label: ASD FieldSpec 4 spectrometer
+#         level: 5
+#       - label: LICOR LI6800 Portable Photosynthesis systems
+#         level: 3
+#       - label: Trimble GPS
+#         level: 5
+#       - label: ArcGIS Field maps
+#         level: 5
+# languages:
+#   - name: English
+#     level: 5
+#     label: Fluent
+
+# awards:
+#   - title: 3MT People's Choice Award
+#     awarder: Graduate College, University of Iowa
+#     date: "2025-11-13"
+#     summary: Awarded for presenting "Tracking Bur Oak Blight Across Iowa".
+#     icon: hero/trophy

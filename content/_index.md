@@ -14,14 +14,19 @@ sections:
     content:
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: me
-      text: ''
+      text: |
+        I am a GIS and remote sensing professional with experience turning spatial and imagery data into actionable insight. I work across the full workflow of acquiring and processing satellite and aerial imagery, performing image classification and change detection, and building analyses that map and monitor conditions across landscapes. My focus is on producing clear, reliable geospatial products that support decision-making.
+
+        On the technical side, I work in Python and R alongside platforms like Google Earth Engine, ArcGIS, and QGIS, applying machine learning methods to classification, prediction, and modeling problems. I'm comfortable moving between data processing, spatial analysis, visualization, and web mapping, and I enjoy building workflows that are reproducible and scalable.
+
+        I bring a strong applied foundation across research, teaching, and consulting settings, along with a habit of learning new tools and methods quickly. I'm looking to apply these skills to real-world problems in environmental monitoring, natural resources, and related fields where spatial data can drive better outcomes.
       # Show a call-to-action button under your biography? (optional)
-      button:
-        text: Download CV
-        url: uploads/resume.pdf
+      # button:
+        # text: Download CV
+        # url: uploads/resume.pdf
       headings:
-        about: ''
-        education: ''
+        about: 'About Myself'
+        education: 'Education'
         interests: ''
     design:
       # Use the new Gradient Mesh which automatically adapts to the selected theme colors
@@ -31,24 +36,20 @@ sections:
 
       # Name heading sizing to accommodate long or short names
       name:
-        size: md # Options: xs, sm, md, lg (default), xl
+        size: sm # Options: xs, sm, md, lg (default), xl
 
       # Avatar customization
       avatar:
         size: medium # Options: small (150px), medium (200px, default), large (320px), xl (400px), xxl (500px)
         shape: circle # Options: circle (default), square, rounded
-  - block: markdown
-    content:
-      title: '📚 My Research'
-      subtitle: ''
-      text: |-
-        Use this area to speak to your mission. I'm a research scientist in the Moonshot team at DeepMind. I blog about machine learning, deep learning, and moonshots.
-
-        I apply a range of qualitative and quantitative methods to comprehensively investigate the role of science and technology in the economy.
-
-        Please reach out to collaborate 😃
-    design:
-      columns: '1'
+  # - block: markdown
+  #   content:
+  #     title: '📚 My Research'
+  #     subtitle: ''
+  #     text: |-
+  #       My research integrates imaging and non-imaging hyperspectral remote sensing to detect and map Bur Oak Blight (BOB) severity across North Iowa. At the leaf level, I combine hyperspectral reflectance with gas exchange measurements to model photosynthetic capacity parameters using machine learning. At broader scales, I leverage satellite imagery and spectral classification methods to map disease extent, bridging leaf-level physiology with landscape-scale geospatial analysis. 😃
+  #   design:
+  #     columns: '1'
   - block: collection
     id: papers
     content:
@@ -59,17 +60,17 @@ sections:
         featured_only: true
     design:
       view: article-grid
-      columns: 2
-  - block: collection
-    content:
-      title: Recent Publications
-      text: ''
-      filters:
-        folders:
-          - publications
-        exclude_featured: false
-    design:
-      view: citation
+      columns: 3
+  # - block: collection
+  #   content:
+  #     title: Recent Publications
+  #     text: ''
+  #     filters:
+  #       folders:
+  #         - publications
+  #       exclude_featured: false
+  #   design:
+  #     view: citation
   - block: collection
     id: talks
     content:
@@ -82,7 +83,7 @@ sections:
   - block: collection
     id: news
     content:
-      title: Recent News
+      title: Instructor Experience
       subtitle: ''
       text: ''
       # Page type to display. E.g. post, talk, publication...
@@ -129,3 +130,4 @@ sections:
         css_class: 'bg-primary-300 dark:bg-primary-700'
         css_style: ''
 ---
+ 
